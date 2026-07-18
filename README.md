@@ -1,12 +1,12 @@
 # Hi, I'm Michael 👋
 
-**VoIP & Backend Engineer** — designing and building AI-driven telephony systems and voice bots for 10+ years.
+**VoIP & Backend Engineer** with 10+ years in telephony and backend systems — these days designing and building AI-driven telephony and voice bots.
 
-- 🏢 Backend & VoIP engineering at **JustGroup**
 - 📍 Based in Serbia 🇷🇸
 - ☎️ Deep expertise in **Asterisk** and **Kamailio** — from dialplans and Realtime architecture to multi-tenant PBX platforms
 - 🤖 Currently focused on **AI voice agents**: real-time speech pipelines, LLM-powered IVRs, conversational bots
-- 🛠️ Building CRMs, Telegram bots, and telephony control planes with **Node.js / TypeScript** and **PHP**
+- 🛠️ Building CRM solutions (including **SuiteCRM**-based customizations), Telegram bots, and telephony control planes with **Node.js / TypeScript** and **PHP**
+- 🚀 **Open to new projects and collaborations**
 
 ## 🧰 Tech Stack
 
