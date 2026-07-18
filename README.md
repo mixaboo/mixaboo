@@ -1,8 +1,8 @@
-[README.md](https://github.com/user-attachments/files/30148879/README.md)# Hi, I'm Michael 👋
+# Hi, I'm Michael 👋
 
 **VoIP & Backend Engineer** — designing and building AI-driven telephony systems and voice bots for 10+ years.
 
-- 🏢 Backend & VoIP engineering
+- 🏢 Backend & VoIP engineering at **JustGroup**
 - 📍 Based in Serbia 🇷🇸
 - ☎️ Deep expertise in **Asterisk** and **Kamailio** — from dialplans and Realtime architecture to multi-tenant PBX platforms
 - 🤖 Currently focused on **AI voice agents**: real-time speech pipelines, LLM-powered IVRs, conversational bots
@@ -35,8 +35,14 @@
 ## 📊 GitHub Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mixaboo&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mixaboo&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mixaboo&theme=github_dark" alt="Profile details" />
+</p>
+<p>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mixaboo&theme=github_dark" alt="Top languages by repo" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mixaboo&theme=github_dark" alt="Top languages by commit" />
+</p>
+<p>
+  <img height="180" src="https://streak-stats.demolab.com?user=mixaboo&theme=github-dark-blue&hide_border=true" alt="Commit streak" />
 </p>
 
 ## 📫 Get in Touch
