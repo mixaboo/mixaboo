@@ -44,10 +44,6 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mixaboo&theme=github_dark" alt="Profile details" />
 </p>
 <p>
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mixaboo&theme=github_dark" alt="Top languages by repo" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mixaboo&theme=github_dark" alt="Top languages by commit" />
-</p>
-<p>
   <img height="180" src="https://streak-stats.demolab.com?user=mixaboo&theme=github-dark-blue&hide_border=true" alt="Commit streak" />
 </p>
 
