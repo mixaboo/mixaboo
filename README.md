@@ -5,7 +5,8 @@
 - 📍 Based in Serbia 🇷🇸
 - ☎️ Deep expertise in **Asterisk** and **Kamailio** — from dialplans and Realtime architecture to multi-tenant PBX platforms
 - 🤖 Currently focused on **AI voice agents**: real-time speech pipelines, LLM-powered IVRs, conversational bots
-- 🛠️ Building CRM solutions (including **SuiteCRM**-based customizations), Telegram bots, and telephony control planes with **Node.js / TypeScript** and **PHP**
+- 🛠️ Building CRM solutions (including **SuiteCRM**-based customizations), **API services**, Telegram bots, and telephony control planes with **Node.js / TypeScript** and **PHP**
+- 🐧 Strong in **Linux administration** and **databases** — schema design, query tuning, keeping production systems fast and reliable
 - 🚀 **Open to new projects and collaborations**
 
 ## 🧰 Tech Stack
@@ -22,7 +23,12 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge)
+
+**Infrastructure & Data**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Databases](https://img.shields.io/badge/SQL%20%2F%20NoSQL%20Databases-4479A1?style=for-the-badge)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
