@@ -1,4 +1,5 @@
 # Hi, I'm Michael 👋
+> **Building better calls with code.**
 
 **VoIP & Backend Engineer** with 10+ years in telephony and backend systems — these days designing and building AI-driven telephony and voice bots.
 
